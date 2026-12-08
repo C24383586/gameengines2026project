@@ -1,8 +1,8 @@
-[gd_scene load_steps=15 format=3 uid="uid://chnd8keo7amdx"]
+[gd_scene format=3 uid="uid://chnd8keo7amdx"]
 
 [ext_resource type="PackedScene" uid="uid://ddllnjmdqqyyf" path="res://addons/godot-xr-tools/objects/pickable_cat.tscn" id="1_4wo87"]
 [ext_resource type="PackedScene" uid="uid://b4wekqp5058vf" path="res://models/catapult.blend" id="2_xqbhs"]
-[ext_resource type="Material" uid="uid://cfbemmsaypw07" path="res://instrument_material.tres" id="3_fcn6n"]
+[ext_resource type="ArrayMesh" uid="uid://cbm4ol6sbbxk3" path="res://models/Cylinder.res" id="3_ireic"]
 [ext_resource type="Script" uid="uid://bmnknsqiejvk0" path="res://elastic.gd" id="3_xqbhs"]
 [ext_resource type="PackedScene" uid="uid://3e403sj57fm7" path="res://ball.tscn" id="5_6a3l7"]
 [ext_resource type="PackedScene" uid="uid://bk2p8yi205u7g" path="res://imaginary_ball.tscn" id="6_t5eko"]
@@ -10,10 +10,10 @@
 [ext_resource type="AudioStream" uid="uid://dpghc0x4dkw53" path="res://sounds/knife-throw-2-88028.mp3" id="8_ireic"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_ireic"]
-size = Vector3(0.0883179, 0.0678711, 0.550293)
+size = Vector3(0.0883179, 0.0678711, 0.84039307)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_fpvkw"]
-size = Vector3(0.0794678, 0.0646973, 0.520996)
+size = Vector3(0.0794678, 0.0646973, 0.33752435)
 
 [sub_resource type="SphereShape3D" id="SphereShape3D_fcn6n"]
 radius = 0.130388
@@ -25,62 +25,62 @@ radius = 0.130388
 [sub_resource type="BoxMesh" id="BoxMesh_ireic"]
 size = Vector3(0.3, 0.01, 0.01)
 
-[node name="PickableObject" instance=ExtResource("1_4wo87")]
+[node name="PickableObject" unique_id=316505893 instance=ExtResource("1_4wo87")]
 
-[node name="catapult2" parent="." index="0" instance=ExtResource("2_xqbhs")]
+[node name="catapult2" parent="." index="0" unique_id=1373788412 instance=ExtResource("2_xqbhs")]
 
-[node name="catapult" parent="catapult2" index="0"]
-surface_material_override/0 = ExtResource("3_fcn6n")
+[node name="catapult" parent="catapult2" index="0" unique_id=539226996]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 0, 0, 0)
+mesh = ExtResource("3_ireic")
 
 [node name="CollisionShape3D" parent="." index="1"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.00186157, 0.0192871, 0.224854)
 shape = SubResource("BoxShape3D_ireic")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="CollisionShape3D" index="0"]
-transform = Transform3D(0.947813, 0, 0.318827, 0, 1, 0, -0.318827, 0, 0.947813, -0.090781, 0, -0.42986)
+[node name="CollisionShape3D" type="CollisionShape3D" parent="CollisionShape3D" index="0" unique_id=1003113912]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.15, 0, -0.4)
 shape = SubResource("BoxShape3D_fpvkw")
 
-[node name="CollisionShape3D2" type="CollisionShape3D" parent="CollisionShape3D" index="1"]
-transform = Transform3D(0.959639, 0, -0.281236, 0, 1, 0, 0.281236, 0, 0.959639, 0.102086, 0.0736084, -0.42986)
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="CollisionShape3D" index="1" unique_id=1648796470]
+transform = Transform3D(-4.3711402e-08, 0, 1.0000004, 0, 1, 0, -1.0000004, 0, -4.3711402e-08, -0.15, 0, 0.4)
 shape = SubResource("BoxShape3D_fpvkw")
 
-[node name="elastic" type="Area3D" parent="." index="2"]
+[node name="elastic" type="Area3D" parent="." index="2" unique_id=1499305241]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.394383)
 script = ExtResource("3_xqbhs")
 ball_scene = ExtResource("5_6a3l7")
 imaginary_ball_scene = ExtResource("6_t5eko")
 
-[node name="center_collision" type="CollisionShape3D" parent="elastic" index="0"]
+[node name="center_collision" type="CollisionShape3D" parent="elastic" index="0" unique_id=587081650]
 shape = SubResource("SphereShape3D_fcn6n")
 
-[node name="left" type="Marker3D" parent="." index="3"]
+[node name="left" type="Marker3D" parent="." index="3" unique_id=1422255834]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.138842, 0, -0.407421)
 
-[node name="left_elastic" type="Node3D" parent="left" index="0"]
+[node name="left_elastic" type="Node3D" parent="left" index="0" unique_id=1565699380]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.138842, 0, 0.407421)
 visible = false
 
-[node name="left_elastic" type="MeshInstance3D" parent="left/left_elastic" index="0"]
+[node name="left_elastic" type="MeshInstance3D" parent="left/left_elastic" index="0" unique_id=279216234]
 mesh = SubResource("BoxMesh_xqbhs")
 skeleton = NodePath("../..")
 
-[node name="right" type="Marker3D" parent="." index="4"]
+[node name="right" type="Marker3D" parent="." index="4" unique_id=1452500416]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.136566, 0, -0.407421)
 
-[node name="right_elastic" type="Node3D" parent="right" index="0"]
+[node name="right_elastic" type="Node3D" parent="right" index="0" unique_id=1507435052]
 visible = false
 
-[node name="right_elastic" type="MeshInstance3D" parent="right/right_elastic" index="0"]
+[node name="right_elastic" type="MeshInstance3D" parent="right/right_elastic" index="0" unique_id=783932162]
 mesh = SubResource("BoxMesh_fcn6n")
 skeleton = NodePath("../..")
 
-[node name="Stretch" type="AudioStreamPlayer" parent="." index="5"]
+[node name="Stretch" type="AudioStreamPlayer" parent="." index="5" unique_id=801678872]
 stream = ExtResource("7_ry7la")
 
-[node name="throw" type="AudioStreamPlayer" parent="." index="6"]
+[node name="throw" type="AudioStreamPlayer" parent="." index="6" unique_id=1919763798]
 stream = ExtResource("8_ireic")
 
-[node name="unstretched" type="MeshInstance3D" parent="." index="7"]
+[node name="unstretched" type="MeshInstance3D" parent="." index="7" unique_id=666282136]
 transform = Transform3D(1, 0, 0, 0, -0.980785, 0.19509, 0, -0.19509, -0.980785, 0, 0.0484153, -0.407456)
 mesh = SubResource("BoxMesh_ireic")
 
