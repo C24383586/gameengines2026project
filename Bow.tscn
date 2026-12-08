@@ -4,8 +4,8 @@
 [ext_resource type="PackedScene" uid="uid://b4wekqp5058vf" path="res://models/catapult.blend" id="2_xqbhs"]
 [ext_resource type="ArrayMesh" uid="uid://cbm4ol6sbbxk3" path="res://models/Cylinder.res" id="3_ireic"]
 [ext_resource type="Script" uid="uid://bmnknsqiejvk0" path="res://elastic.gd" id="3_xqbhs"]
-[ext_resource type="PackedScene" uid="uid://3e403sj57fm7" path="res://ball.tscn" id="5_6a3l7"]
-[ext_resource type="PackedScene" uid="uid://bk2p8yi205u7g" path="res://imaginary_ball.tscn" id="6_t5eko"]
+[ext_resource type="PackedScene" uid="uid://3e403sj57fm7" path="res://Arrow.tscn" id="5_6a3l7"]
+[ext_resource type="PackedScene" uid="uid://bk2p8yi205u7g" path="res://ImaginaryArrow.tscn" id="6_t5eko"]
 [ext_resource type="AudioStream" uid="uid://dsx4bm1cgv1e4" path="res://sounds/rubber-stretch-rip-1-6809.mp3" id="7_ry7la"]
 [ext_resource type="AudioStream" uid="uid://dpghc0x4dkw53" path="res://sounds/knife-throw-2-88028.mp3" id="8_ireic"]
 

@@ -1,8 +1,8 @@
-[gd_scene load_steps=17 format=3 uid="uid://c8emmou0hkuy4"]
+[gd_scene format=3 uid="uid://c8emmou0hkuy4"]
 
 [ext_resource type="Script" uid="uid://ba007mfh858nm" path="res://pop_game.gd" id="1_huihk"]
 [ext_resource type="AudioStream" uid="uid://v5qy4dnxvlql" path="res://sounds/spawn.wav" id="2_gd4vy"]
-[ext_resource type="PackedScene" uid="uid://chnd8keo7amdx" path="res://pickable_catepult.tscn" id="2_vyht1"]
+[ext_resource type="PackedScene" uid="uid://chnd8keo7amdx" path="res://Bow.tscn" id="2_vyht1"]
 [ext_resource type="PackedScene" uid="uid://b4kad2kuba1yn" path="res://addons/godot-xr-tools/hands/scenes/lowpoly/left_hand_low.tscn" id="3_jnlp7"]
 [ext_resource type="PackedScene" uid="uid://b4ysuy43poobf" path="res://addons/godot-xr-tools/functions/function_pickup.tscn" id="3_l8v81"]
 [ext_resource type="PackedScene" uid="uid://l2n30mpbkdyw" path="res://addons/godot-xr-tools/hands/scenes/lowpoly/right_hand_low.tscn" id="4_l8v81"]
@@ -31,64 +31,64 @@ radius = 0.1
 
 [sub_resource type="WorldBoundaryShape3D" id="WorldBoundaryShape3D_vyht1"]
 
-[node name="pop_game" type="Node3D"]
+[node name="pop_game" type="Node3D" unique_id=1262081021]
 script = ExtResource("1_huihk")
 
-[node name="Spawn" type="AudioStreamPlayer" parent="."]
+[node name="Spawn" type="AudioStreamPlayer" parent="." unique_id=673107082]
 stream = ExtResource("2_gd4vy")
 
-[node name="catepult" parent="." instance=ExtResource("2_vyht1")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.99323, 2.03823, 2.85855)
+[node name="catepult" parent="." unique_id=1561544974 instance=ExtResource("2_vyht1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.1575894, 0.6599736, 2.85855)
 
-[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1828249434]
 transform = Transform3D(0.687595, 0.628817, -0.363047, -9.8385e-09, 0.5, 0.866025, 0.726095, -0.595474, 0.343797, 0, 0, 0)
 shadow_enabled = true
 
-[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1789466956]
 environment = SubResource("Environment_vvh5c")
 
-[node name="XROrigin3D" type="XROrigin3D" parent="."]
+[node name="XROrigin3D" type="XROrigin3D" parent="." unique_id=768401753]
 transform = Transform3D(-4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, 0, 0, 1.65076)
 
-[node name="XRCamera3D" type="XRCamera3D" parent="XROrigin3D"]
+[node name="XRCamera3D" type="XRCamera3D" parent="XROrigin3D" unique_id=1117130714]
 transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 0, 0.742418, 0)
 
-[node name="left" type="XRController3D" parent="XROrigin3D"]
+[node name="left" type="XRController3D" parent="XROrigin3D" unique_id=1746779750]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.632502, 0, 0)
 tracker = &"left_hand"
 
-[node name="LeftHand" parent="XROrigin3D/left" instance=ExtResource("3_jnlp7")]
+[node name="LeftHand" parent="XROrigin3D/left" unique_id=1258595510 instance=ExtResource("3_jnlp7")]
 
-[node name="FunctionPickup" parent="XROrigin3D/left" instance=ExtResource("3_l8v81")]
+[node name="FunctionPickup" parent="XROrigin3D/left" unique_id=1163178055 instance=ExtResource("3_l8v81")]
 
-[node name="right" type="XRController3D" parent="XROrigin3D" groups=["right_hand"]]
+[node name="right" type="XRController3D" parent="XROrigin3D" unique_id=746731068 groups=["right_hand"]]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.774989, 0, 0)
 tracker = &"right_hand"
 
-[node name="RightHand" parent="XROrigin3D/right" instance=ExtResource("4_l8v81")]
+[node name="RightHand" parent="XROrigin3D/right" unique_id=513287924 instance=ExtResource("4_l8v81")]
 
-[node name="Area3D" type="Area3D" parent="XROrigin3D/right"]
+[node name="Area3D" type="Area3D" parent="XROrigin3D/right" unique_id=1524608695]
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="XROrigin3D/right/Area3D"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="XROrigin3D/right/Area3D" unique_id=1006478040]
 shape = SubResource("SphereShape3D_tw3kd")
 
-[node name="Explosion" type="AudioStreamPlayer" parent="."]
+[node name="Explosion" type="AudioStreamPlayer" parent="." unique_id=2103754059]
 stream = ExtResource("6_huihk")
 
-[node name="table" type="CSGBox3D" parent="."]
+[node name="table" type="CSGBox3D" parent="." unique_id=134439696]
 transform = Transform3D(0.942057, 0, -0.335452, 0, 1, 0, 0.335452, 0, 0.942057, 2.46971, 0.58268, 2.9351)
 use_collision = true
 size = Vector3(2, 0.1, 1.14661)
 material = ExtResource("8_tw3kd")
 
-[node name="CSGCylinder3D" type="CSGCylinder3D" parent="table"]
+[node name="CSGCylinder3D" type="CSGCylinder3D" parent="table" unique_id=1466255801]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.858268, -0.3, 0.366)
 radius = 0.1
 height = 0.5
 smooth_faces = false
 material = ExtResource("8_tw3kd")
 
-[node name="CSGCylinder3D2" type="CSGCylinder3D" parent="table"]
+[node name="CSGCylinder3D2" type="CSGCylinder3D" parent="table" unique_id=1112214877]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.853159, -0.3, -0.341579)
 material_override = ExtResource("8_tw3kd")
 radius = 0.1
@@ -96,26 +96,26 @@ height = 0.5
 smooth_faces = false
 material = ExtResource("8_tw3kd")
 
-[node name="CSGCylinder3D3" type="CSGCylinder3D" parent="table"]
+[node name="CSGCylinder3D3" type="CSGCylinder3D" parent="table" unique_id=1154225352]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.817096, -0.3, 0.366)
 radius = 0.1
 height = 0.5
 smooth_faces = false
 material = ExtResource("8_tw3kd")
 
-[node name="CSGCylinder3D4" type="CSGCylinder3D" parent="table"]
+[node name="CSGCylinder3D4" type="CSGCylinder3D" parent="table" unique_id=820132956]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.822205, -0.3, -0.341579)
 radius = 0.1
 height = 0.5
 smooth_faces = false
 material = ExtResource("8_tw3kd")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="."]
+[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=1503436370]
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=1563945186]
 shape = SubResource("WorldBoundaryShape3D_vyht1")
 
-[node name="alien_spawner" type="Marker3D" parent="."]
+[node name="alien_spawner" type="Marker3D" parent="." unique_id=1127822396]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.49274, 2.38833, 0.539097)
 script = ExtResource("10_tw3kd")
 ufo_scene = ExtResource("9_huihk")
@@ -123,4 +123,4 @@ radius = 2.0
 count = 5
 rate = 5
 
-[node name="explosion" parent="." instance=ExtResource("10_gd4vy")]
+[node name="explosion" parent="." unique_id=841252008 instance=ExtResource("10_gd4vy")]

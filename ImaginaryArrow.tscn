@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://bk2p8yi205u7g"]
+
+[ext_resource type="ArrayMesh" uid="uid://cis1f7dwx5c4f" path="res://models/Cylinder_001.res" id="1_8wn4p"]
+[ext_resource type="ArrayMesh" uid="uid://b7ox6h0ljap6i" path="res://models/Cone.res" id="2_ltya3"]
+[ext_resource type="ArrayMesh" uid="uid://dn0gcclsaitix" path="res://models/Circle.res" id="3_lmxnx"]
+
+[node name="Node3D" type="Node3D" unique_id=816993893]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1287156048]
+mesh = ExtResource("1_8wn4p")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="MeshInstance3D" unique_id=942537162]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.19996107, 0, 0)
+mesh = ExtResource("2_ltya3")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="MeshInstance3D" unique_id=529477106]
+mesh = ExtResource("3_lmxnx")
+skeleton = NodePath("../MeshInstance3D")

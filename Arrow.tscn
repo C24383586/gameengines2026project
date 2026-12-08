@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://3e403sj57fm7"]
+
+[ext_resource type="Script" uid="uid://bwo117ni3j0ri" path="res://ball.gd" id="1_bju6y"]
+[ext_resource type="ArrayMesh" uid="uid://cis1f7dwx5c4f" path="res://models/Cylinder_001.res" id="2_n8qm0"]
+[ext_resource type="ArrayMesh" uid="uid://b7ox6h0ljap6i" path="res://models/Cone.res" id="3_qxlae"]
+[ext_resource type="ArrayMesh" uid="uid://dn0gcclsaitix" path="res://models/Circle.res" id="4_l8ug3"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ireic"]
+size = Vector3(0.5472183, 0.0029296875, 0.008239746)
+
+[node name="Arrow" type="RigidBody3D" unique_id=936316214 groups=["ball"]]
+script = ExtResource("1_bju6y")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=264351467]
+mesh = ExtResource("2_n8qm0")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="MeshInstance3D" unique_id=225812518]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.19996107, 0, 0)
+mesh = ExtResource("3_qxlae")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="MeshInstance3D" unique_id=390784694]
+mesh = ExtResource("4_l8ug3")
+skeleton = NodePath("../MeshInstance3D")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=833695665]
+transform = Transform3D(0.75, 0, 0, 0, 0.75, 0, 0, 0, 0.75, -0.0029668808, 0, 0)
+shape = SubResource("BoxShape3D_ireic")
