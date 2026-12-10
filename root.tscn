@@ -11,8 +11,7 @@
 [ext_resource type="PackedScene" uid="uid://uqh3s4twev0v" path="res://alien.tscn" id="9_huihk"]
 [ext_resource type="PackedScene" uid="uid://cd4ucm3khtlf5" path="res://explosion.tscn" id="10_gd4vy"]
 [ext_resource type="Script" uid="uid://rln53nbjrlys" path="res://alien_spawner.gd" id="10_tw3kd"]
-[ext_resource type="PackedScene" uid="uid://bhc6ml03jw2ky" path="res://target_object_standing.tscn" id="12_eji0w"]
-[ext_resource type="Material" uid="uid://bnyjlxwny14y1" path="res://catepult.tres" id="13_qwhpj"]
+[ext_resource type="PackedScene" uid="uid://dl5q5wtj5otds" path="res://target_range.tscn" id="11_gd4vy"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_pq8q7"]
 sky_horizon_color = Color(0.662243, 0.671743, 0.686743, 1)
@@ -40,7 +39,7 @@ script = ExtResource("1_huihk")
 stream = ExtResource("2_gd4vy")
 
 [node name="catepult" parent="." unique_id=1561544974 instance=ExtResource("2_vyht1")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.1575894, 0.6599736, 2.85855)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.08305049, 0.912992, 2.85855)
 
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1828249434]
 transform = Transform3D(0.687595, 0.628817, -0.363047, -9.8385e-09, 0.5, 0.866025, 0.726095, -0.595474, 0.343797, 0, 0, 0)
@@ -78,7 +77,7 @@ shape = SubResource("SphereShape3D_tw3kd")
 stream = ExtResource("6_huihk")
 
 [node name="table" type="CSGBox3D" parent="." unique_id=134439696]
-transform = Transform3D(0.942057, 0, -0.335452, 0, 1, 0, 0.335452, 0, 0.942057, 2.46971, 0.58268, 2.9351)
+transform = Transform3D(0.942057, 0, -0.335452, 0, 1, 0, 0.335452, 0, 0.942057, -0.057989836, 0.7207916, 2.9351)
 use_collision = true
 size = Vector3(2, 0.1, 1.14661)
 material = ExtResource("8_tw3kd")
@@ -127,6 +126,4 @@ rate = 5
 
 [node name="explosion" parent="." unique_id=841252008 instance=ExtResource("10_gd4vy")]
 
-[node name="TargetObject" parent="." unique_id=1990102618 instance=ExtResource("12_eji0w")]
-transform = Transform3D(1.9319402, 0, -0.51730746, 0, 2, 0, 0.51730746, 0, 1.9319402, 0.85641944, 0.5, -0.40012833)
-surface_material_override/0 = ExtResource("13_qwhpj")
+[node name="TargetRange" parent="." unique_id=229025609 instance=ExtResource("11_gd4vy")]

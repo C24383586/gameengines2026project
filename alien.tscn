@@ -1,4 +1,4 @@
-[gd_scene load_steps=9 format=4 uid="uid://uqh3s4twev0v"]
+[gd_scene format=4 uid="uid://uqh3s4twev0v"]
 
 [ext_resource type="Script" uid="uid://b2vd6xmbvdk55" path="res://alien.gd" id="1_0cgv7"]
 [ext_resource type="AudioStream" uid="uid://cxvpo2egevp8l" path="res://sounds/jump.wav" id="2_uphwn"]
@@ -45,24 +45,24 @@ albedo_color = Color(0.256333, 1, 0.03, 1)
 radius = 0.340039
 height = 0.720549
 
-[node name="alien" type="Node3D"]
+[node name="alien" type="Node3D" unique_id=300046174]
 script = ExtResource("1_0cgv7")
 
-[node name="blip" type="AudioStreamPlayer" parent="."]
+[node name="blip" type="AudioStreamPlayer" parent="." unique_id=807835531]
 stream = ExtResource("2_wk2vo")
 
-[node name="Synth" type="AudioStreamPlayer" parent="."]
+[node name="Synth" type="AudioStreamPlayer" parent="." unique_id=182994466]
 stream = ExtResource("2_uphwn")
 
-[node name="mesh" type="MeshInstance3D" parent="."]
+[node name="mesh" type="MeshInstance3D" parent="." unique_id=1882290613]
 transform = Transform3D(-0.410758, 0, -3.59096e-08, 0, 0.410758, 0, 3.59096e-08, 0, -0.410758, 0.0208158, -0.193555, -0.0398185)
 mesh = SubResource("ArrayMesh_jr602")
 skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_l8v81")
 
-[node name="Area3D" type="Area3D" parent="."]
+[node name="Area3D" type="Area3D" parent="." unique_id=78713192]
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" unique_id=1463498664]
 shape = SubResource("CapsuleShape3D_wk2vo")
 
 [connection signal="body_entered" from="Area3D" to="." method="_on_area_3d_body_entered"]

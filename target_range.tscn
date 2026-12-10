@@ -1,0 +1,145 @@
+[gd_scene format=3 uid="uid://dl5q5wtj5otds"]
+
+[ext_resource type="Script" uid="uid://d2iiargbtpx57" path="res://targetrangerotation.gd" id="1_7gfa4"]
+[ext_resource type="PackedScene" uid="uid://d4bhtj8cp4su1" path="res://alientest.tscn" id="1_v11vm"]
+[ext_resource type="AudioStream" uid="uid://biv25b73wi16u" path="res://sounds/explosion.wav" id="3_tjbfn"]
+
+[node name="TargetRange" type="Node3D" unique_id=229025609]
+script = ExtResource("1_7gfa4")
+
+[node name="Ring1" type="Node3D" parent="." unique_id=175923131]
+
+[node name="alien" parent="Ring1" unique_id=1747091976 instance=ExtResource("1_v11vm")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 5, 0, 0)
+
+[node name="alien2" parent="Ring1" unique_id=1325576658 instance=ExtResource("1_v11vm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 6)
+
+[node name="alien3" parent="Ring1" unique_id=15282499 instance=ExtResource("1_v11vm")]
+transform = Transform3D(1.1924881e-08, 0, -1, 0, 1, 0, 1, 0, 1.1924881e-08, -6, 0, 0)
+
+[node name="alien4" parent="Ring1" unique_id=1521238290 instance=ExtResource("1_v11vm")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, -6)
+
+[node name="alien5" parent="Ring1" unique_id=892170761 instance=ExtResource("1_v11vm")]
+transform = Transform3D(0.70710677, 0, 0.70710677, 0, 1, 0, -0.70710677, 0, 0.70710677, 4.33, 0, 4.33)
+
+[node name="alien6" parent="Ring1" unique_id=1309928124 instance=ExtResource("1_v11vm")]
+transform = Transform3D(-0.70710677, 0, 0.70710677, 0, 1, 0, -0.70710677, 0, -0.70710677, 4.33, 0, -4.33)
+
+[node name="alien7" parent="Ring1" unique_id=554367723 instance=ExtResource("1_v11vm")]
+transform = Transform3D(-0.7071068, 0, -0.7071067, 0, 1, 0, 0.7071067, 0, -0.7071068, -4.33, 0, -4.33)
+
+[node name="alien8" parent="Ring1" unique_id=2119530868 instance=ExtResource("1_v11vm")]
+transform = Transform3D(0.70710665, 0, -0.7071069, 0, 1, 0, 0.7071069, 0, 0.70710665, -4.33, 0, 4.33)
+
+[node name="Ring2" type="Node3D" parent="." unique_id=1376851398]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 0)
+
+[node name="alien" parent="Ring2" unique_id=1252660765 instance=ExtResource("1_v11vm")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 5, 0, 0)
+
+[node name="alien2" parent="Ring2" unique_id=1828355025 instance=ExtResource("1_v11vm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 6)
+
+[node name="alien3" parent="Ring2" unique_id=1072258032 instance=ExtResource("1_v11vm")]
+transform = Transform3D(1.1924881e-08, 0, -1, 0, 1, 0, 1, 0, 1.1924881e-08, -6, 0, 0)
+
+[node name="alien4" parent="Ring2" unique_id=1782646953 instance=ExtResource("1_v11vm")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, -6)
+
+[node name="alien5" parent="Ring2" unique_id=2023376472 instance=ExtResource("1_v11vm")]
+transform = Transform3D(0.70710677, 0, 0.70710677, 0, 1, 0, -0.70710677, 0, 0.70710677, 4.33, 0, 4.33)
+
+[node name="alien6" parent="Ring2" unique_id=864211424 instance=ExtResource("1_v11vm")]
+transform = Transform3D(-0.70710677, 0, 0.70710677, 0, 1, 0, -0.70710677, 0, -0.70710677, 4.33, 0, -4.33)
+
+[node name="alien7" parent="Ring2" unique_id=1869523448 instance=ExtResource("1_v11vm")]
+transform = Transform3D(-0.7071068, 0, -0.7071067, 0, 1, 0, 0.7071067, 0, -0.7071068, -4.33, 0, -4.33)
+
+[node name="alien8" parent="Ring2" unique_id=238653897 instance=ExtResource("1_v11vm")]
+transform = Transform3D(0.70710665, 0, -0.7071069, 0, 1, 0, 0.7071069, 0, 0.70710665, -4.33, 0, 4.33)
+
+[node name="Ring3" type="Node3D" parent="." unique_id=189318770]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4, 0)
+
+[node name="alien" parent="Ring3" unique_id=798378825 instance=ExtResource("1_v11vm")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 5, 0, 0)
+
+[node name="alien2" parent="Ring3" unique_id=929507966 instance=ExtResource("1_v11vm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 6)
+
+[node name="alien3" parent="Ring3" unique_id=1521558489 instance=ExtResource("1_v11vm")]
+transform = Transform3D(1.1924881e-08, 0, -1, 0, 1, 0, 1, 0, 1.1924881e-08, -6, 0, 0)
+
+[node name="alien4" parent="Ring3" unique_id=1750015668 instance=ExtResource("1_v11vm")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, -6)
+
+[node name="alien5" parent="Ring3" unique_id=1172659983 instance=ExtResource("1_v11vm")]
+transform = Transform3D(0.70710677, 0, 0.70710677, 0, 1, 0, -0.70710677, 0, 0.70710677, 4.33, 0, 4.33)
+
+[node name="alien6" parent="Ring3" unique_id=410995948 instance=ExtResource("1_v11vm")]
+transform = Transform3D(-0.70710677, 0, 0.70710677, 0, 1, 0, -0.70710677, 0, -0.70710677, 4.33, 0, -4.33)
+
+[node name="alien7" parent="Ring3" unique_id=1389152923 instance=ExtResource("1_v11vm")]
+transform = Transform3D(-0.7071068, 0, -0.7071067, 0, 1, 0, 0.7071067, 0, -0.7071068, -4.33, 0, -4.33)
+
+[node name="alien8" parent="Ring3" unique_id=2088692475 instance=ExtResource("1_v11vm")]
+transform = Transform3D(0.70710665, 0, -0.7071069, 0, 1, 0, 0.7071069, 0, 0.70710665, -4.33, 0, 4.33)
+
+[node name="Ring4" type="Node3D" parent="." unique_id=253405554]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 6, 0)
+
+[node name="alien" parent="Ring4" unique_id=2051314546 instance=ExtResource("1_v11vm")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 5, 0, 0)
+
+[node name="alien2" parent="Ring4" unique_id=121020220 instance=ExtResource("1_v11vm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 6)
+
+[node name="alien3" parent="Ring4" unique_id=1176283364 instance=ExtResource("1_v11vm")]
+transform = Transform3D(1.1924881e-08, 0, -1, 0, 1, 0, 1, 0, 1.1924881e-08, -6, 0, 0)
+
+[node name="alien4" parent="Ring4" unique_id=1032342719 instance=ExtResource("1_v11vm")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, -6)
+
+[node name="alien5" parent="Ring4" unique_id=1094853143 instance=ExtResource("1_v11vm")]
+transform = Transform3D(0.70710677, 0, 0.70710677, 0, 1, 0, -0.70710677, 0, 0.70710677, 4.33, 0, 4.33)
+
+[node name="alien6" parent="Ring4" unique_id=824846068 instance=ExtResource("1_v11vm")]
+transform = Transform3D(-0.70710677, 0, 0.70710677, 0, 1, 0, -0.70710677, 0, -0.70710677, 4.33, 0, -4.33)
+
+[node name="alien7" parent="Ring4" unique_id=1202410647 instance=ExtResource("1_v11vm")]
+transform = Transform3D(-0.7071068, 0, -0.7071067, 0, 1, 0, 0.7071067, 0, -0.7071068, -4.33, 0, -4.33)
+
+[node name="alien8" parent="Ring4" unique_id=342929725 instance=ExtResource("1_v11vm")]
+transform = Transform3D(0.70710665, 0, -0.7071069, 0, 1, 0, 0.7071069, 0, 0.70710665, -4.33, 0, 4.33)
+
+[node name="Ring5" type="Node3D" parent="." unique_id=2012321254]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 8, 0)
+
+[node name="alien" parent="Ring5" unique_id=1079760991 instance=ExtResource("1_v11vm")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 5, 0, 0)
+
+[node name="alien2" parent="Ring5" unique_id=1200020511 instance=ExtResource("1_v11vm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 6)
+
+[node name="alien3" parent="Ring5" unique_id=2080152795 instance=ExtResource("1_v11vm")]
+transform = Transform3D(1.1924881e-08, 0, -1, 0, 1, 0, 1, 0, 1.1924881e-08, -6, 0, 0)
+
+[node name="alien4" parent="Ring5" unique_id=1100266854 instance=ExtResource("1_v11vm")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, -6)
+
+[node name="alien5" parent="Ring5" unique_id=679844567 instance=ExtResource("1_v11vm")]
+transform = Transform3D(0.70710677, 0, 0.70710677, 0, 1, 0, -0.70710677, 0, 0.70710677, 4.33, 0, 4.33)
+
+[node name="alien6" parent="Ring5" unique_id=1356514775 instance=ExtResource("1_v11vm")]
+transform = Transform3D(-0.70710677, 0, 0.70710677, 0, 1, 0, -0.70710677, 0, -0.70710677, 4.33, 0, -4.33)
+
+[node name="alien7" parent="Ring5" unique_id=1999845224 instance=ExtResource("1_v11vm")]
+transform = Transform3D(-0.7071068, 0, -0.7071067, 0, 1, 0, 0.7071067, 0, -0.7071068, -4.33, 0, -4.33)
+
+[node name="alien8" parent="Ring5" unique_id=311080479 instance=ExtResource("1_v11vm")]
+transform = Transform3D(0.70710665, 0, -0.7071069, 0, 1, 0, 0.7071069, 0, 0.70710665, -4.33, 0, 4.33)
+
+[node name="Explosion" type="AudioStreamPlayer" parent="." unique_id=1740882852]
+stream = ExtResource("3_tjbfn")

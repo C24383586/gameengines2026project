@@ -3,33 +3,59 @@ extends Node3D
 var xr_interface
 	# when the scene is loaded, assign these variables from the scene
 @onready var ufo_spawner = $alien_spawner
-@onready var dude = $player
+#@onready var dude = $player
 
 @onready var environment:Environment = $WorldEnvironment.environment
 
 var alien_count:int=0
 
-func _ready():
-	
+func _ready() -> void:
+	var xr_started := initialize_xr()
+
+	if not xr_started:
+		print("XR initialization failed")
+		# Choose what should happen:
+		# get_tree().quit()
+		# show an error message
+		# continue in normal desktop mode
+
+
+func initialize_xr() -> bool:
 	xr_interface = XRServer.find_interface("OpenXR")
-	if xr_interface and xr_interface.is_initialized():
-		print("OpenXR initialised successfully")
 
-		# Turn off v-sync!
-		DisplayServer.window_set_vsync_mode(DisplayServer.VSYNC_DISABLED)
+	if xr_interface == null:
+		print("OpenXR interface was not found")
+		return false
 
-		# Change our main viewport to output to the HMD
-		get_viewport().use_xr = true
-		var modes = xr_interface.get_supported_environment_blend_modes()
-		if XRInterface.XR_ENV_BLEND_MODE_ALPHA_BLEND in modes:
-			xr_interface.environment_blend_mode = XRInterface.XR_ENV_BLEND_MODE_ALPHA_BLEND
-		elif XRInterface.XR_ENV_BLEND_MODE_ADDITIVE in modes:
-			xr_interface.environment_blend_mode = XRInterface.XR_ENV_BLEND_MODE_ADDITIVE
-		else:
-			print("ARGH!!!!")
-			return false
+	if not xr_interface.is_initialized():
+		print("OpenXR could not be initialized")
+		return false
+
+	print("OpenXR initialized successfully")
+
+	DisplayServer.window_set_vsync_mode(
+		DisplayServer.VSYNC_DISABLED
+	)
+
+	get_viewport().use_xr = true
+
+	var modes: Array = (
+		xr_interface.get_supported_environment_blend_modes()
+	)
+
+	if XRInterface.XR_ENV_BLEND_MODE_ALPHA_BLEND in modes:
+		xr_interface.environment_blend_mode = (
+			XRInterface.XR_ENV_BLEND_MODE_ALPHA_BLEND
+	)
+	elif XRInterface.XR_ENV_BLEND_MODE_ADDITIVE in modes:
+		xr_interface.environment_blend_mode = (
+			XRInterface.XR_ENV_BLEND_MODE_ADDITIVE
+	)
 	else:
-		print("OpenXR not initialized, please check if your headset is connected")
+		print("No supported environment blend mode was found")
+		return false
+
+	return true
 	get_window().set_current_screen(1)
 	
 	get_viewport().transparent_bg = true
