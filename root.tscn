@@ -11,6 +11,8 @@
 [ext_resource type="PackedScene" uid="uid://uqh3s4twev0v" path="res://alien.tscn" id="9_huihk"]
 [ext_resource type="PackedScene" uid="uid://cd4ucm3khtlf5" path="res://explosion.tscn" id="10_gd4vy"]
 [ext_resource type="Script" uid="uid://rln53nbjrlys" path="res://alien_spawner.gd" id="10_tw3kd"]
+[ext_resource type="PackedScene" uid="uid://bhc6ml03jw2ky" path="res://target_object_standing.tscn" id="12_eji0w"]
+[ext_resource type="Material" uid="uid://bnyjlxwny14y1" path="res://catepult.tres" id="13_qwhpj"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_pq8q7"]
 sky_horizon_color = Color(0.662243, 0.671743, 0.686743, 1)
@@ -124,3 +126,7 @@ count = 5
 rate = 5
 
 [node name="explosion" parent="." unique_id=841252008 instance=ExtResource("10_gd4vy")]
+
+[node name="TargetObject" parent="." unique_id=1990102618 instance=ExtResource("12_eji0w")]
+transform = Transform3D(1.9319402, 0, -0.51730746, 0, 2, 0, 0.51730746, 0, 1.9319402, 0.85641944, 0.5, -0.40012833)
+surface_material_override/0 = ExtResource("13_qwhpj")
