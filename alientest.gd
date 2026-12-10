@@ -5,8 +5,6 @@ var explosion_scene:PackedScene=preload("explosion.tscn")
 var color:Color
 
 func _ready() -> void:
-	var mesh:MeshInstance3D = get_node("mesh") 
-	mesh.get_surface_override_material(0).albedo_color = color
 	scale = Vector3.ZERO
 	
 	var tween = create_tween().set_trans(Tween.TRANS_ELASTIC).set_ease(Tween.EASE_IN_OUT)
