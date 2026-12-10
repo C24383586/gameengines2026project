@@ -1,4 +1,6 @@
 [gd_resource type="StandardMaterial3D" format=3 uid="uid://bfn044xkgeqf1"]
 
+[ext_resource type="Texture2D" uid="uid://6em0c5jkddcd" path="res://models/wood-seamless-texture-patterns-2k-20482048-1.jpg" id="1_5327l"]
+
 [resource]
-albedo_color = Color(2.69532e-06, 0.837389, 0.942932, 1)
+albedo_texture = ExtResource("1_5327l")

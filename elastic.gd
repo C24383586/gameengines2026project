@@ -8,6 +8,20 @@ var p = 0
 
 var can_stretch = false
 
+# force is the forward movement of the projectile
+@export var force = 20.0
+@export var g = Vector3.DOWN * 9.8
+# t was just to keep track of time
+var t = 0
+# speed is just to make things move faster
+@export var speed = 1
+
+var velocity = Vector3()
+
+# init_xy is the initial upward angle while init_xz is the angle pointing toward the target.
+var init_xy = 0
+var init_xz = 0
+
 func input_float_changed(name, value):
 	p = value
 	pass
@@ -20,6 +34,10 @@ func _ready():
 	get_tree().get_root().add_child.call_deferred(imaginary_ball)
 	imaginary_ball.visible = true
 	imaginary_ball.mass = 0
+	
+	rotate_x(init_xy)
+	rotate_y(init_xz)
+	velocity += -transform.basis.z * force
 
 
 @onready var left = $"../left"
@@ -48,7 +66,8 @@ func _process(delta):
 			ball.global_position = right_hand.global_position
 			var dir = center.global_position - right_hand.global_position
 			dir = dir.normalized()
-			ball.apply_force(dir * power * dist)
+			ball.apply_force(g * delta * speed)
+			look_at(transform.origin + velocity.normalized(), Vector3.UP)
 			get_tree().get_root().add_child(ball)
 			$"../Stretch".stop()
 			$"../throw".play()
@@ -86,7 +105,7 @@ func _process(delta):
 		imaginary_ball.visible = false
 		$"../unstretched".visible = true
 	
-	# print(p)
+
 
 
 func _on_area_entered(area: Area3D) -> void:
