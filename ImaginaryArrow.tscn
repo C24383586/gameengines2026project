@@ -7,6 +7,7 @@
 [node name="Node3D" type="Node3D" unique_id=816993893]
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1287156048]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0)
 mesh = ExtResource("1_8wn4p")
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="MeshInstance3D" unique_id=942537162]
