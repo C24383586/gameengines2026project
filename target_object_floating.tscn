@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://bhd0ta4oq0uik"]
+
+[ext_resource type="ArrayMesh" uid="uid://bynwkd0addaid" path="res://TargetBody.res" id="1_ck76j"]
+[ext_resource type="ArrayMesh" uid="uid://tmqd6i2ws2v6" path="res://TargetRings.res" id="2_gf3we"]
+[ext_resource type="Material" uid="uid://bnyjlxwny14y1" path="res://catepult.tres" id="3_4jprv"]
+
+[node name="TargetObject" type="MeshInstance3D" unique_id=1990102618]
+transform = Transform3D(0.9659701, 0, -0.25865373, 0, 1, 0, 0.25865373, 0, 0.9659701, 0, 0, 0)
+mesh = ExtResource("1_ck76j")
+
+[node name="Rings" type="MeshInstance3D" parent="." unique_id=1699200136]
+transform = Transform3D(-0.99999994, 0, -8.940697e-08, 0, 1, 0, 8.940697e-08, 0, -0.99999994, 0.0071197376, 0, 0.35891637)
+mesh = ExtResource("2_gf3we")
+surface_material_override/0 = ExtResource("3_4jprv")
