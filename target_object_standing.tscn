@@ -1,17 +1,17 @@
 [gd_scene format=3 uid="uid://bhc6ml03jw2ky"]
 
-[ext_resource type="ArrayMesh" uid="uid://bynwkd0addaid" path="res://TargetBody.res" id="1_56hud"]
-[ext_resource type="ArrayMesh" uid="uid://tmqd6i2ws2v6" path="res://TargetRings.res" id="2_u4h0g"]
-[ext_resource type="ArrayMesh" uid="uid://den8s3d4rl545" path="res://TargetStand.res" id="3_u4h0g"]
+[ext_resource type="ArrayMesh" uid="uid://bynwkd0addaid" path="res://TargetBody.res" id="1_47j8i"]
+[ext_resource type="ArrayMesh" uid="uid://tmqd6i2ws2v6" path="res://TargetRings.res" id="2_n233h"]
+[ext_resource type="ArrayMesh" uid="uid://den8s3d4rl545" path="res://TargetStand.res" id="3_88uuv"]
 
 [node name="TargetObject" type="MeshInstance3D" unique_id=1990102618]
-transform = Transform3D(0.9659701, 0, -0.25865373, 0, 1, 0, 0.25865373, 0, 0.9659701, 0, 0, 0)
-mesh = ExtResource("1_56hud")
+transform = Transform3D(1.9319402, 0, -0.51730746, 0, 2, 0, 0.51730746, 0, 1.9319402, 0, 0, 0)
+mesh = ExtResource("1_47j8i")
 
 [node name="Rings" type="MeshInstance3D" parent="." unique_id=1699200136]
 transform = Transform3D(-0.99999994, 0, -8.940697e-08, 0, 1, 0, 8.940697e-08, 0, -0.99999994, 0.005, 0, 0.351)
-mesh = ExtResource("2_u4h0g")
+mesh = ExtResource("2_n233h")
 
 [node name="Stand" type="MeshInstance3D" parent="." unique_id=1995959698]
 transform = Transform3D(-0.9659258, 0.2588191, 1.1313344e-08, 0, -4.371139e-08, 1, 0.2588191, 0.9659258, 4.222196e-08, 0.035, -0.17, 0.17)
-mesh = ExtResource("3_u4h0g")
+mesh = ExtResource("3_88uuv")
