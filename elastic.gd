@@ -49,6 +49,7 @@ func _process(delta):
 			var dir = center.global_position - right_hand.global_position
 			dir = dir.normalized()
 			ball.apply_force(dir * power * dist)
+			ball.look_at(dir);
 			get_tree().get_root().add_child(ball)
 			$"../Stretch".stop()
 			$"../throw".play()

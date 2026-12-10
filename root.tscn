@@ -1,16 +1,12 @@
 [gd_scene format=3 uid="uid://c8emmou0hkuy4"]
 
 [ext_resource type="Script" uid="uid://ba007mfh858nm" path="res://pop_game.gd" id="1_huihk"]
-[ext_resource type="AudioStream" uid="uid://v5qy4dnxvlql" path="res://sounds/spawn.wav" id="2_gd4vy"]
 [ext_resource type="PackedScene" uid="uid://chnd8keo7amdx" path="res://Bow.tscn" id="2_vyht1"]
 [ext_resource type="PackedScene" uid="uid://b4kad2kuba1yn" path="res://addons/godot-xr-tools/hands/scenes/lowpoly/left_hand_low.tscn" id="3_jnlp7"]
 [ext_resource type="PackedScene" uid="uid://b4ysuy43poobf" path="res://addons/godot-xr-tools/functions/function_pickup.tscn" id="3_l8v81"]
 [ext_resource type="PackedScene" uid="uid://l2n30mpbkdyw" path="res://addons/godot-xr-tools/hands/scenes/lowpoly/right_hand_low.tscn" id="4_l8v81"]
 [ext_resource type="AudioStream" uid="uid://biv25b73wi16u" path="res://sounds/explosion.wav" id="6_huihk"]
 [ext_resource type="Material" uid="uid://bfn044xkgeqf1" path="res://table.tres" id="8_tw3kd"]
-[ext_resource type="PackedScene" uid="uid://uqh3s4twev0v" path="res://alien.tscn" id="9_huihk"]
-[ext_resource type="PackedScene" uid="uid://cd4ucm3khtlf5" path="res://explosion.tscn" id="10_gd4vy"]
-[ext_resource type="Script" uid="uid://rln53nbjrlys" path="res://alien_spawner.gd" id="10_tw3kd"]
 [ext_resource type="PackedScene" uid="uid://dl5q5wtj5otds" path="res://target_range.tscn" id="11_gd4vy"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_pq8q7"]
@@ -34,9 +30,6 @@ radius = 0.1
 
 [node name="pop_game" type="Node3D" unique_id=1262081021]
 script = ExtResource("1_huihk")
-
-[node name="Spawn" type="AudioStreamPlayer" parent="." unique_id=673107082]
-stream = ExtResource("2_gd4vy")
 
 [node name="catepult" parent="." unique_id=1561544974 instance=ExtResource("2_vyht1")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.08305049, 0.912992, 2.85855)
@@ -115,15 +108,5 @@ material = ExtResource("8_tw3kd")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=1563945186]
 shape = SubResource("WorldBoundaryShape3D_vyht1")
-
-[node name="alien_spawner" type="Marker3D" parent="." unique_id=1127822396]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.49274, 2.38833, 0.539097)
-script = ExtResource("10_tw3kd")
-ufo_scene = ExtResource("9_huihk")
-radius = 2.0
-count = 5
-rate = 5
-
-[node name="explosion" parent="." unique_id=841252008 instance=ExtResource("10_gd4vy")]
 
 [node name="TargetRange" parent="." unique_id=229025609 instance=ExtResource("11_gd4vy")]

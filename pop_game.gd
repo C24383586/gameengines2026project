@@ -63,7 +63,7 @@ func initialize_xr() -> bool:
 	environment.ambient_light_source = Environment.AMBIENT_SOURCE_COLOR
 	get_window().set_current_screen(1)
 
-	next_level()
+	#next_level()
 	pass
 	
 
@@ -75,20 +75,20 @@ func _unhandled_input(event: InputEvent) -> void:
 		get_tree().quit()		
 
 
-func next_level():
-	$Spawn.play()
-	ufo_spawner.radius = 1
-	ufo_spawner.count = level + 1
-	ufo_spawner.rate  = level + 1
-	# ufo_spawner.position = dude.position
-	ufo_spawner.spawn()	
-	level = level + 1
-	# next target
-	target = target + ufo_spawner.count
-
-
-func _process(delta):
-	# if the dude reaches the target, advance to next level
-	if alien_count == target:
-		next_level()
-	pass
+#func next_level():
+	#$Spawn.play()
+	#ufo_spawner.radius = 1
+	#ufo_spawner.count = level + 1
+	#ufo_spawner.rate  = level + 1
+	## ufo_spawner.position = dude.position
+	#ufo_spawner.spawn()	
+	#level = level + 1
+	## next target
+	#target = target + ufo_spawner.count
+#
+#
+#func _process(delta):
+	## if the dude reaches the target, advance to next level
+	#if alien_count == target:
+		#next_level()
+	#pass
