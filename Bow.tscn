@@ -6,8 +6,8 @@
 [ext_resource type="Script" uid="uid://bmnknsqiejvk0" path="res://elastic.gd" id="3_xqbhs"]
 [ext_resource type="PackedScene" uid="uid://3e403sj57fm7" path="res://Arrow.tscn" id="5_6a3l7"]
 [ext_resource type="PackedScene" uid="uid://bk2p8yi205u7g" path="res://ImaginaryArrow.tscn" id="6_t5eko"]
-[ext_resource type="AudioStream" uid="uid://dsx4bm1cgv1e4" path="res://sounds/rubber-stretch-rip-1-6809.mp3" id="7_ry7la"]
-[ext_resource type="AudioStream" uid="uid://dpghc0x4dkw53" path="res://sounds/knife-throw-2-88028.mp3" id="8_ireic"]
+[ext_resource type="AudioStream" uid="uid://2g3y3s4qy7tu" path="res://sounds/BowDraw.mp3" id="7_ql83v"]
+[ext_resource type="AudioStream" uid="uid://bmg0dvlxtix3m" path="res://sounds/BowRelease.mp3" id="8_0qvfd"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_ireic"]
 size = Vector3(0.0883179, 0.0678711, 0.84039307)
@@ -75,10 +75,10 @@ mesh = SubResource("BoxMesh_fcn6n")
 skeleton = NodePath("../..")
 
 [node name="Stretch" type="AudioStreamPlayer" parent="." index="5" unique_id=801678872]
-stream = ExtResource("7_ry7la")
+stream = ExtResource("7_ql83v")
 
 [node name="throw" type="AudioStreamPlayer" parent="." index="6" unique_id=1919763798]
-stream = ExtResource("8_ireic")
+stream = ExtResource("8_0qvfd")
 
 [node name="unstretched" type="MeshInstance3D" parent="." index="7" unique_id=666282136]
 transform = Transform3D(-2.1855694e-08, 0, 0.5, 0, 0.5, 0, -0.5, 0, -2.1855694e-08, -0.3, 0, 0)

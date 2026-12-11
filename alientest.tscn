@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://d4bhtj8cp4su1"]
 
 [ext_resource type="Script" uid="uid://djote6hb58yjb" path="res://alientest.gd" id="1_d30w2"]
-[ext_resource type="AudioStream" uid="uid://biq3k2p3qbvjk" path="res://sounds/Powerup18.wav" id="2_do0s1"]
+[ext_resource type="AudioStream" uid="uid://csanmwjqehbab" path="res://sounds/freesound_community-poof-of-smoke-87381.mp3" id="2_do0s1"]
 [ext_resource type="AudioStream" uid="uid://cxvpo2egevp8l" path="res://sounds/jump.wav" id="3_fmqam"]
 [ext_resource type="PackedScene" uid="uid://bhd0ta4oq0uik" path="res://target_object_floating.tscn" id="4_do0s1"]
 
