@@ -5,7 +5,7 @@ Student Number: C24383586
 
 Class Group: Individual
 
-Video: [![YouTube]https://youtu.be/NPH2qakg_t0
+Video: [![YouTube](https://youtu.be/NPH2qakg_t0)
 
 # Description of the project
 Archery is a game about shooting target with a bow to learn Archery, The player is in the centre of a circle of rotating target that the player can shoot with a bow provided to them. Shoot as many as you can to win!
